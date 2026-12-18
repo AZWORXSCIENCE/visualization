@@ -16,3 +16,7 @@ This repository holds a place in the [organization registry](https://github.com/
 See [contribution guidance](CONTRIBUTING.md) and [agent instructions](AGENTS.md).
 
 [Governance V2.1](https://github.com/AZWORXSCIENCE/science/blob/main/decisions/0002-governance-v2.1.md) · [Multi-license policy](https://github.com/AZWORXSCIENCE/science/blob/main/LICENSING.md). Reserved status remains unchanged; no blanket license grant.
+
+## Mission 12 conditional preparation
+
+[Research scope](proposals/mission-12-research-scope.md) — documentation only; reserved. Implementation depends on approved Mission 11 closeout and separate founder authorization.
