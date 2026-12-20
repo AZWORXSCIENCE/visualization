@@ -28,7 +28,8 @@ describe('Independent Mission 12 regressions',()=>{
  it('renders actual full producer with exact query proof, rejects repackaged fake IDs and result mutation',()=>{
    const q={...FULL_PINNED_QUERY},p=replayPinnedQuery(q);
    const spec:GraphViewSpec={...g,data_class:'PINNED_PRODUCER',producer_result:p,bounds:{max_visible_nodes:250,max_visible_edges:600},visible_concept_ids:p.ordered_concept_ids,visible_edges:p.edges.map(e=>({prerequisite_id:e.prerequisite_id,dependent_id:e.dependent_id}))};
-   const rendered=renderGraphView(spec,q);expect(rendered.result.render_status).toBe('RENDER_OK');expect(rendered.nodes).toHaveLength(96);expect(rendered.edges).toHaveLength(188);
+   const rendered=renderGraphView(spec,q);expect(rendered.result.render_status).toBe('RENDER_OK');expect(rendered.nodes).toHaveLength(96);expect(rendered.edges).toHaveLength(188);expect(rendered.nodes.map(n=>n.id)).toEqual(p.ordered_concept_ids);
+   for(const layout_policy of ['discipline_clustered','learning_path_sequence'] as const){const other=renderGraphView({...spec,layout_policy},q);expect(other.nodes.map(n=>n.id)).toEqual(p.ordered_concept_ids);}
    expect(validateRenderResult(rendered.result,spec,q).ok).toBe(true);
    const tampered=structuredClone(rendered.result);tampered.accessible_alternative.concept_ids=[];expect(validateRenderResult(tampered,spec,q).ok).toBe(false);
    rendered.result.producer_result!.status='OK_EMPTY';expect(spec.producer_result.status).toBe('OK');expect(validateRenderResult(rendered.result,spec,q).ok).toBe(false);

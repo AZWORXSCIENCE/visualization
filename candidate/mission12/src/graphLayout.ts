@@ -257,6 +257,9 @@ export function renderGraphView(spec: unknown, proof?: GraphQuerySpec): GraphRen
     }
   }
 
+  // Preserve producer order in returned/DOM traversal without changing spatial layout.
+  const indexById = new Map(ids.map((id,i)=>[id,i]));
+  positionedNodes.sort((a,b)=>indexById.get(a.id)!-indexById.get(b.id)!);
   const positionedEdges: PositionedEdge[] = edges.map((e) => {
     const src = nodeMap.get(e.prerequisite_id)!;
     const dst = nodeMap.get(e.dependent_id)!;

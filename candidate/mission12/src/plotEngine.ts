@@ -143,6 +143,7 @@ export function renderPlotSpec(spec: unknown): PlotRenderOutput {
 
   let xMin = Math.min(...xs);
   let xMax = Math.max(...xs);
+  if (validSpec.chart_type === "vector_2d") { xMin=Math.min(0,xMin); xMax=Math.max(0,xMax); }
   if (xMin === xMax) {
     xMin -= 1;
     xMax += 1;

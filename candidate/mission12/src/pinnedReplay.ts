@@ -10,7 +10,7 @@ export interface Snapshot {
   snapshot_id: string;
   nodes: (NodeOwnership & {concept_version?: string})[];
   edges: ProducerEdge[];
-  source_refs: SourceRef[];
+  source_refs: (SourceRef & {raw_sha256?:string; manifest_variant?:string})[];
   topological_order: string[];
   [key: string]: unknown;
 }
