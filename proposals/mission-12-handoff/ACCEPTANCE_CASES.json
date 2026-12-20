@@ -1,0 +1,158 @@
+{
+  "status": "NOT_RUN",
+  "cases": [
+    {
+      "id": "VIZ-01",
+      "objective": "Versioned visualization contract",
+      "fixture": "exact schema digest and valid/invalid fixtures",
+      "procedure": "Validate contracts and mutate required fields",
+      "pass_criterion": "Valid accepted; invalid rejected; upstream schema resolved offline",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-02",
+      "objective": "Pinned graph IDs and edge direction",
+      "fixture": "producer ordered IDs, edges, provenance; reversed edge",
+      "procedure": "Render and compare original ID/edge subsets; inject invented/reversed edge",
+      "pass_criterion": "No reversal, reordering or invention; invalid rejected",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-03",
+      "objective": "Deterministic layout and ordering",
+      "fixture": "identical input repeated; stable deterministic ordering",
+      "procedure": "Render twice within same renderer version, compare coordinate/layout IDs",
+      "pass_criterion": "Identical results; deterministic tie-break; no random layout",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-04",
+      "objective": "Graph truncation/empty states",
+      "fixture": "OK_EMPTY, OK_TRUNCATED, unknown/error and render truncation",
+      "procedure": "Render each status and enforce smaller visible bound",
+      "pass_criterion": "Correct text/empty diagnostic; producer and renderer statuses independent",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-05",
+      "objective": "Synthetic mathematical plot reference values",
+      "fixture": "linear/quadratic/sin/cos analytic reference points, null gaps",
+      "procedure": "Compare generated numeric samples with independent expected values",
+      "pass_criterion": "Absolute error <=1e-9 within declared bounded domain; null breaks line",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-06",
+      "objective": "Units, labels and legend",
+      "fixture": "axis units, series label, declarative data",
+      "procedure": "Render each supported chart and compare input labels/units",
+      "pass_criterion": "Exact text, units and legend; no implied conversions",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-07",
+      "objective": "Textual/table equivalents",
+      "fixture": "graph/learning order and chart with nulls",
+      "procedure": "Compare actual displayed table/list to graphic and data rows",
+      "pass_criterion": "Equivalent ordered IDs, directed edges and points including gaps",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-08",
+      "objective": "Keyboard and non-color cues",
+      "fixture": "keyboard-only focus, zoom/reset, non-color state",
+      "procedure": "Perform selection, reset, navigation and escape",
+      "pass_criterion": "Keyboard equivalents; visible focus, cues beyond hue",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-09",
+      "objective": "Contrast and reduced motion",
+      "fixture": "each theme, reduced motion, contrast samples",
+      "procedure": "Measure applicable WCAG contrast and operate reduced-motion mode",
+      "pass_criterion": "Applicable WCAG 2.2 AA criteria met; independent/manual evidence pending",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-10",
+      "objective": "Responsive viewport bounds",
+      "fixture": "320/768/1440px, max graph/plot and zoom",
+      "procedure": "Resize and pan; measure bounds on recorded devices",
+      "pass_criterion": "No uncontrolled overflow, render stays bounded, text alternative usable",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-11",
+      "objective": "Invalid/oversize input rejected",
+      "fixture": "invalid schemas, payload 1,000,001 bytes, duplicate keys, NaN, unbounded samples/params",
+      "procedure": "Run malformed/oversize inputs before layout",
+      "pass_criterion": "Fail closed with safe diagnostics; no partial misleading graphic",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "VIZ-12",
+      "objective": "No remote data or code execution",
+      "fixture": "malicious labels, formula strings, URLs and network monitoring",
+      "procedure": "Render as text or reject; run offline; inspect network",
+      "pass_criterion": "No arbitrary execution, external fetch, unsafe markup or credentials",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "X12-01",
+      "objective": "Web uses exact visualization contract",
+      "fixture": "exact visualization proposal digest, mismatch fixture",
+      "procedure": "Web consumes owner interface; attempt mismatched schema digest",
+      "pass_criterion": "Matching version works; mismatch fails closed, no duplicate engine",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "X12-02",
+      "objective": "Metadata, source identity and producer status preserved",
+      "fixture": "exact producer bytes, identity and status; synthetic fixture",
+      "procedure": "Compare input and presented/returned source identity and classifications",
+      "pass_criterion": "Producer unchanged; no status substitution or claim inflation",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "X12-03",
+      "objective": "Accessibility and keyboard integration",
+      "fixture": "embedded graph + screen reader, navigation and keyboard",
+      "procedure": "Operate as part of Web page including focus return",
+      "pass_criterion": "No focus traps; semantic equivalents remain accessible",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "X12-04",
+      "objective": "Bounded rendering and error behavior",
+      "fixture": "max allowed, oversized and malformed graph/plot",
+      "procedure": "Run all from integrated Web view",
+      "pass_criterion": "Bounded or explicit rejection/truncation; safe diagnostic and recoverable UI",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    },
+    {
+      "id": "X12-05",
+      "objective": "Local preview with no public deployment",
+      "fixture": "loopback-only build and offline/network logs",
+      "procedure": "Start local preview; inspect requests and hosts",
+      "pass_criterion": "No public deployment, telemetry, mutation, or remote runtime calls",
+      "status": "NOT_RUN",
+      "evidence_required": "Record commit, fixture digest, procedure/tool/device, actual result and artifact; no pass until executed."
+    }
+  ]
+}

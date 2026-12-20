@@ -1,0 +1,61 @@
+{
+  "status": "NORMALIZED_PROPOSAL_EXTERNAL_RESEARCH_PENDING",
+  "governance": {
+    "validation_level": "L0",
+    "license": "NOASSERTION",
+    "independent_scientific_review": "PENDING",
+    "rights_review": "DEFERRED",
+    "independent_security_review": "PENDING"
+  },
+  "files": {
+    "ACCEPTANCE_CASES.json": {
+      "sha256": "c61398b603a44d4e4444aa0683fc85ff70b914d9fbf30801b5c7ba2ae958186b",
+      "bytes": 8511
+    },
+    "CONTRACT_PROPOSAL.json": {
+      "sha256": "236f05221bb3128f785f775ad209d43485725948f69949eaad9cf0444c7b76be",
+      "bytes": 21149
+    },
+    "IMPLEMENTATION_HANDOFF.md": {
+      "sha256": "657dc2bee247677eca80baf662b4788041d48c806f418184fcd6d5207926821f",
+      "bytes": 2598
+    },
+    "INTAKE_RECEIPT.json": {
+      "sha256": "67c192957155516e08734274585a2123b8bd16694c05694b55ba04a28fc6e173",
+      "bytes": 1122
+    },
+    "PROPOSAL_CHECKS.json": {
+      "sha256": "d70168285102fd8d90c7cc6b5fd3089fae157226d763b10d854156e2cc4bf7b9",
+      "bytes": 3144
+    },
+    "REFERENCES.bib": {
+      "sha256": "496effee15b4e50280b94b00b817f6f0e97cb87ac8d5e0476ca1207d760f51a0",
+      "bytes": 3155
+    },
+    "RESEARCH_REPORT.md": {
+      "sha256": "3ddbc7c68b073770b77f1a25886eecc9b9bcbeb698fdfa4081aca93694660b2c",
+      "bytes": 1552
+    },
+    "REUSE_MATRIX.json": {
+      "sha256": "438f04b8383d2db282e874c7a74495752f8eaefe36cd0324bb6e751f5a753d9f",
+      "bytes": 3488
+    },
+    "RISK_REGISTER.md": {
+      "sha256": "fa7b3bcf1369d012972cd612d9038263644e04eabb4afce8aa2a93bfc4709bd3",
+      "bytes": 1327
+    },
+    "SOURCE_REGISTRY.json": {
+      "sha256": "9a69dd7e05bafa35303b1b261b89ae158836323b85566a65980a205b2cd429ac",
+      "bytes": 6854
+    },
+    "SYNTHETIC_FIXTURES.json": {
+      "sha256": "6dddf802d0af63550f049c886bc7accb2b155adf35b7d7faf7d28305fc3a572b",
+      "bytes": 6920
+    },
+    "CHECK_PROPOSAL.py": {
+      "sha256": "ce9223574d24dcbbd8716bfe511d5ad78c03849b335116d57eabc36df4a8d9ba",
+      "bytes": 9174
+    }
+  },
+  "application_acceptance": "NOT_RUN"
+}

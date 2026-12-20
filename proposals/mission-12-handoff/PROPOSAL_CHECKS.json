@@ -1,0 +1,152 @@
+{
+  "status": "LOCAL_PROPOSAL_CHECKS_ONLY",
+  "checks": [
+    {
+      "name": "valid graph schema + semantics",
+      "status": "PASS",
+      "expected": "accept"
+    },
+    {
+      "name": "valid linear spec",
+      "status": "PASS",
+      "expected": "accept"
+    },
+    {
+      "name": "valid illustrative result schema + identity",
+      "status": "PASS",
+      "expected": "accept"
+    },
+    {
+      "name": "missing function_id",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "missing domain",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "missing parameters",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "missing sampling_count",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "reversed domain",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "unbounded parameter",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "extra parameter",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "unsupported function",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "mixed modes",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "too many samples",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "duplicate ID",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "reordered IDs",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "unknown ID",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "reversed edge",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "requested node bound",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "requested edge bound",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "incorrect pinned class",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "changed producer",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "wrong input identity",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "wrong text rows",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "invented render truncation",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "duplicate JSON key",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "nonfinite JSON",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "oversize bytes",
+      "status": "PASS",
+      "expected": "reject"
+    },
+    {
+      "name": "strict JSON roundtrip",
+      "status": "PASS",
+      "expected": "accept"
+    }
+  ],
+  "application_acceptance": "NOT_RUN",
+  "limitations": [
+    "No UI rendered or performance benchmarked",
+    "No independent security/scientific/accessibility review",
+    "No source authenticity test using actual producer runtime",
+    "External research pending"
+  ]
+}
