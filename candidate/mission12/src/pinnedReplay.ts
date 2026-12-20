@@ -93,6 +93,20 @@ export function replayLocalQuery(snapshot:Snapshot,q:GraphQuerySpec):ProducerQue
   return JSON.parse(JSON.stringify(out)) as ProducerQueryResult;
 }
 export const FULL_PINNED_QUERY: Readonly<GraphQuerySpec> = Object.freeze({contract_id:'knowledge-graph.query-spec.v0.1',schema_version:'0.1.0',snapshot_sha256:PINNED_SNAPSHOT_SHA256,operation:'learning_order',concept_id:null,max_depth:64,max_results:1000});
+// Cache only expected digests computed from the private immutable pinned snapshot.
+// Never cache a caller's result or skip canonicalization/schema validation.
+const proofDigests = new Map<string,string>();
 export function verifyPinnedProducerResult(value:unknown,proof:GraphQuerySpec=FULL_PINNED_QUERY):boolean {
-  try{return isProducerSchemaValid(value)&&digestCanonicalObject(value)===digestCanonicalObject(replayPinnedQuery(proof));}catch{return false;}
+  try {
+    const actual = digestCanonicalObject(value);
+    if(!producerSchema(value)) return false;
+    const key = digestCanonicalObject(proof);
+    let expected = proofDigests.get(key);
+    if(expected===undefined) {
+      expected = digestCanonicalObject(replayPinnedQuery(proof));
+      if(proofDigests.size>=64) proofDigests.delete(proofDigests.keys().next().value!);
+      proofDigests.set(key,expected);
+    }
+    return actual===expected;
+  } catch{return false;}
 }

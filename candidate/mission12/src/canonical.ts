@@ -102,10 +102,17 @@ export function canonicalJson(value: unknown): string {
   const stack = new Set<object>();
   let count = 0;
   let bytes = 0;
+  const encoder = new TextEncoder();
   const emit = (v: string) => {
-    bytes += new TextEncoder().encode(v).byteLength;
+    // ASCII tokens have exactly one UTF-8 byte per code unit; reuse the encoder for non-ASCII.
+    bytes += /^[\x00-\x7f]*$/.test(v) ? v.length : encoder.encode(v).byteLength;
     if (bytes > LIMITS.MAX_PAYLOAD_BYTES) throw Error('PAYLOAD_OVERSIZE');
     return v;
+  };
+  const join = (parts: string[]) => {
+    bytes += Math.max(0,parts.length-1);
+    if (bytes > LIMITS.MAX_PAYLOAD_BYTES) throw Error('PAYLOAD_OVERSIZE');
+    return parts.join(',');
   };
   const quote = (v: string) => {
     if (v.length > LIMITS.MAX_PAYLOAD_BYTES) throw Error('PAYLOAD_OVERSIZE');
@@ -133,7 +140,7 @@ export function canonicalJson(value: unknown): string {
           if (!d || !('value' in d)) throw Error('INVALID_ARRAY');
           parts.push(visit(d.value,depth+1));
         }
-        return emit('[')+parts.join(emit(','))+emit(']');
+        return emit('[')+join(parts)+emit(']');
       }
       if (Object.getPrototypeOf(v)!==Object.prototype && Object.getPrototypeOf(v)!==null) throw Error('NON_PLAIN_JSON_OBJECT');
       const keys=Object.keys(v).sort((a,b)=>a<b?-1:a>b?1:0);
@@ -144,11 +151,11 @@ export function canonicalJson(value: unknown): string {
         if (!d || !('value' in d)) throw Error('JSON_ACCESSOR');
         parts.push(quote(k)+emit(':')+visit(d.value,depth+1));
       }
-      return emit('{')+parts.join(emit(','))+emit('}');
+      return emit('{')+join(parts)+emit('}');
     } finally { stack.delete(v); }
   }
   const result=visit(value,0);
-  if (new TextEncoder().encode(result).byteLength>LIMITS.MAX_PAYLOAD_BYTES) throw Error('PAYLOAD_OVERSIZE');
+  if (encoder.encode(result).byteLength>LIMITS.MAX_PAYLOAD_BYTES) throw Error('PAYLOAD_OVERSIZE');
   return result;
 }
 
