@@ -1,0 +1,32 @@
+{
+  "name": "@azworxscience/visualization",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Framework-independent scientific graph and plot renderer core for AZWORXSCIENCE Mission 12.",
+  "license": "NOASSERTION",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.ts",
+      "import": "./src/index.ts"
+    }
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "generate": "node scripts/generate-contracts.mjs",
+    "pretypecheck": "npm run generate",
+    "prebuild": "npm run generate",
+    "pretest": "npm run generate"
+  },
+  "devDependencies": {
+    "ajv": "8.17.1",
+    "esbuild": "0.21.5",
+    "typescript": "^5.6.3",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "status": "INTERNAL_PINS_VERIFIED_EXTERNAL_PENDING",
+  "sources": [
+    {
+      "source_key": "internal_01",
+      "repository": "AZWORXSCIENCE/science",
+      "revision": "defb6bd63bf0fc4d594ff39721ab184b4ee4f802",
+      "path": "proposals/mission-12-preparation.json",
+      "git_blob_sha": "ab676514aaab4b3af37b4c54c9e9eab6237adc3e",
+      "url": "https://github.com/AZWORXSCIENCE/science/blob/defb6bd63bf0fc4d594ff39721ab184b4ee4f802/proposals/mission-12-preparation.json",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_02",
+      "repository": "AZWORXSCIENCE/web",
+      "revision": "cb985afb83b8baaaa3e9dd97eb24ca3863d38ff2",
+      "path": "proposals/mission-12-research-scope.md",
+      "git_blob_sha": "e52151711bfe2b4124e8472d7660f6487443e0de",
+      "url": "https://github.com/AZWORXSCIENCE/web/blob/cb985afb83b8baaaa3e9dd97eb24ca3863d38ff2/proposals/mission-12-research-scope.md",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_03",
+      "repository": "AZWORXSCIENCE/visualization",
+      "revision": "8fecc10af9546f9eed7176816c2986333d7f6aaf",
+      "path": "proposals/mission-12-research-scope.md",
+      "git_blob_sha": "8c752ec40d6978fdbd5b4822b60c58969391362c",
+      "url": "https://github.com/AZWORXSCIENCE/visualization/blob/8fecc10af9546f9eed7176816c2986333d7f6aaf/proposals/mission-12-research-scope.md",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_04",
+      "repository": "AZWORXSCIENCE/knowledge-graph",
+      "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+      "path": "candidate/mission10/contracts/knowledge-graph.query-result.v0.1.schema.json",
+      "git_blob_sha": "28bab74784e90dc79cca12ea8b05046ab1e4422f",
+      "url": "https://github.com/AZWORXSCIENCE/knowledge-graph/blob/22f3962e16039a17c5322560944c7ac31519da9d/candidate/mission10/contracts/knowledge-graph.query-result.v0.1.schema.json",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_05",
+      "repository": "AZWORXSCIENCE/knowledge-graph",
+      "revision": "22f3962e16039a17c5322560944c7ac31519da9d",
+      "path": "candidate/mission10/contracts/knowledge-graph.snapshot.v0.1.schema.json",
+      "git_blob_sha": "49b0a5692ea6857c9b619289713695a31ff5b0e6",
+      "url": "https://github.com/AZWORXSCIENCE/knowledge-graph/blob/22f3962e16039a17c5322560944c7ac31519da9d/candidate/mission10/contracts/knowledge-graph.snapshot.v0.1.schema.json",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_06",
+      "repository": "AZWORXSCIENCE/api",
+      "revision": "4ce5c9434ac4f45dc8a7b5d916fa7c0a4b12f841",
+      "path": "candidate/mission11/openapi.json",
+      "git_blob_sha": "8bc40d0b4a77e2356e81aa6364403ca372bda683",
+      "url": "https://github.com/AZWORXSCIENCE/api/blob/4ce5c9434ac4f45dc8a7b5d916fa7c0a4b12f841/candidate/mission11/openapi.json",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_07",
+      "repository": "AZWORXSCIENCE/agents",
+      "revision": "41d9b8170703e8fb27bbcccfcacbe9473e2d0344",
+      "path": "candidate/mission10/contracts/agents.run-record.v0.1.schema.json",
+      "git_blob_sha": "c46a284e25e9cc92610d55c211d532f052514e23",
+      "url": "https://github.com/AZWORXSCIENCE/agents/blob/41d9b8170703e8fb27bbcccfcacbe9473e2d0344/candidate/mission10/contracts/agents.run-record.v0.1.schema.json",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_08",
+      "repository": "AZWORXSCIENCE/mcp",
+      "revision": "a9bc69e569133326d736bc10c2427f4851669621",
+      "path": "candidate/mission11/README.md",
+      "git_blob_sha": "c1764d3dea957c4b63bd6480b8e10b5fb8fd5858",
+      "url": "https://github.com/AZWORXSCIENCE/mcp/blob/a9bc69e569133326d736bc10c2427f4851669621/candidate/mission11/README.md",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    },
+    {
+      "source_key": "internal_09",
+      "repository": "AZWORXSCIENCE/core",
+      "revision": "538f9dc36969837593076d0c4921b22f181a10e8",
+      "path": "contracts/concept.schema.v1.2.0.json",
+      "git_blob_sha": "17f7c42e9714b51695a9ee3d969ac35d764cf2d1",
+      "url": "https://github.com/AZWORXSCIENCE/core/blob/538f9dc36969837593076d0c4921b22f181a10e8/contracts/concept.schema.v1.2.0.json",
+      "verification": "FETCHED_AT_EXACT_COMMIT",
+      "rights": "NOASSERTION"
+    }
+  ],
+  "external_research_gaps": [
+    {
+      "source_key": "wcag",
+      "topic": "W3C WCAG 2.2 & keyboard/contrast/reflow criteria",
+      "status": "PENDING_GEMINI_SOURCE_RESEARCH",
+      "required_evidence": "Official primary source URL, exact edition/revision, access date, specific supported claim, rights/reuse limit, bibliography key"
+    },
+    {
+      "source_key": "svg",
+      "topic": "SVG accessibility and safe DOM text rendering",
+      "status": "PENDING_GEMINI_SOURCE_RESEARCH",
+      "required_evidence": "Official primary source URL, exact edition/revision, access date, specific supported claim, rights/reuse limit, bibliography key"
+    },
+    {
+      "source_key": "json-schema",
+      "topic": "JSON Schema draft 2020-12 conditional validation and semantic limits",
+      "status": "PENDING_GEMINI_SOURCE_RESEARCH",
+      "required_evidence": "Official primary source URL, exact edition/revision, access date, specific supported claim, rights/reuse limit, bibliography key"
+    },
+    {
+      "source_key": "framework",
+      "topic": "Current official Vite/TypeScript/React or Preact documentation, pinned dependency versions and license/size trade-offs",
+      "status": "PENDING_GEMINI_SOURCE_RESEARCH",
+      "required_evidence": "Official primary source URL, exact edition/revision, access date, specific supported claim, rights/reuse limit, bibliography key"
+    },
+    {
+      "source_key": "rendering",
+      "topic": "Native SVG vs Canvas accessibility, graph layout and bounded rendering; reproducible benchmark method",
+      "status": "PENDING_GEMINI_SOURCE_RESEARCH",
+      "required_evidence": "Official primary source URL, exact edition/revision, access date, specific supported claim, rights/reuse limit, bibliography key"
+    },
+    {
+      "source_key": "security",
+      "topic": "Browser CSP, offline/local-only transport, untrusted JSON and no arbitrary evaluation",
+      "status": "PENDING_GEMINI_SOURCE_RESEARCH",
+      "required_evidence": "Official primary source URL, exact edition/revision, access date, specific supported claim, rights/reuse limit, bibliography key"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "notice": "SYNTHETIC_EDUCATIONAL ONLY. Zero/one hashes and synthetic source references are placeholders, not verified source identity. Render result is an illustrative contract example, not execution evidence.",
+  "graph": {
+    "contract_id": "visualization.graph-view.v0.1",
+    "schema_version": "0.1.0",
+    "data_class": "SYNTHETIC_EDUCATIONAL",
+    "producer_result": {
+      "contract_id": "knowledge-graph.query-result.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "query_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+      "operation": "learning_order",
+      "status": "OK",
+      "ordered_concept_ids": [
+        "synthetic.math.first",
+        "synthetic.math.second"
+      ],
+      "edges": [
+        {
+          "prerequisite_id": "synthetic.math.first",
+          "dependent_id": "synthetic.math.second",
+          "declaration_refs": [
+            {
+              "source_ref_id": "src:synthetic:0000000000000000000000000000000000000000:fixture.json",
+              "declaration_kind": "explicit_edges"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "snapshot_id": "kg-snapshot.synthetic",
+        "edge_direction": "prerequisite_to_dependent",
+        "validation_level": "L0",
+        "license": "NOASSERTION",
+        "source_refs": [
+          {
+            "source_ref_id": "src:synthetic:0000000000000000000000000000000000000000:fixture.json",
+            "repository": "synthetic",
+            "revision": "0000000000000000000000000000000000000000",
+            "path": "fixture.json",
+            "git_blob_sha": "0000000000000000000000000000000000000000"
+          }
+        ],
+        "node_ownership": [
+          {
+            "concept_id": "synthetic.math.first",
+            "owning_repository": "synthetic",
+            "owning_source_ref": "src:synthetic:0000000000000000000000000000000000000000:fixture.json"
+          },
+          {
+            "concept_id": "synthetic.math.second",
+            "owning_repository": "synthetic",
+            "owning_source_ref": "src:synthetic:0000000000000000000000000000000000000000:fixture.json"
+          }
+        ]
+      },
+      "truncated": false,
+      "diagnostics": {
+        "truncation_reason": "NONE",
+        "max_depth_applied": 8,
+        "max_results_applied": 96,
+        "nodes_visited": 2,
+        "total_unbounded_matches": 2,
+        "errors": []
+      }
+    },
+    "layout_policy": "learning_path_sequence",
+    "edge_direction": "prerequisite_to_dependent",
+    "bounds": {
+      "max_visible_nodes": 2,
+      "max_visible_edges": 1
+    },
+    "visible_concept_ids": [
+      "synthetic.math.first",
+      "synthetic.math.second"
+    ],
+    "visible_edges": [
+      {
+        "prerequisite_id": "synthetic.math.first",
+        "dependent_id": "synthetic.math.second"
+      }
+    ]
+  },
+  "plot": {
+    "contract_id": "visualization.plot-spec.v0.1",
+    "schema_version": "0.1.0",
+    "epistemic_label": "SYNTHETIC_EDUCATIONAL",
+    "plot_mode": "allowlisted_function",
+    "chart_type": "line",
+    "function_id": "linear",
+    "domain": {
+      "x_min": -1,
+      "x_max": 1
+    },
+    "parameters": {
+      "a": 2,
+      "b": 1
+    },
+    "sampling_count": 3,
+    "x_axis": {
+      "label": "x",
+      "unit": "1"
+    },
+    "y_axis": {
+      "label": "y",
+      "unit": "1"
+    },
+    "series_label": "y = 2x + 1"
+  },
+  "render_example": {
+    "contract_id": "visualization.render-result.v0.1",
+    "schema_version": "0.1.0",
+    "data_class": "SYNTHETIC_EDUCATIONAL",
+    "input_digest": "a112322cb96c1a560fe3013bcd6e5d8f336547567b71e05d10b0720c18fbf07c",
+    "producer_result": {
+      "contract_id": "knowledge-graph.query-result.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "query_digest": "1111111111111111111111111111111111111111111111111111111111111111",
+      "operation": "learning_order",
+      "status": "OK",
+      "ordered_concept_ids": [
+        "synthetic.math.first",
+        "synthetic.math.second"
+      ],
+      "edges": [
+        {
+          "prerequisite_id": "synthetic.math.first",
+          "dependent_id": "synthetic.math.second",
+          "declaration_refs": [
+            {
+              "source_ref_id": "src:synthetic:0000000000000000000000000000000000000000:fixture.json",
+              "declaration_kind": "explicit_edges"
+            }
+          ]
+        }
+      ],
+      "provenance": {
+        "snapshot_id": "kg-snapshot.synthetic",
+        "edge_direction": "prerequisite_to_dependent",
+        "validation_level": "L0",
+        "license": "NOASSERTION",
+        "source_refs": [
+          {
+            "source_ref_id": "src:synthetic:0000000000000000000000000000000000000000:fixture.json",
+            "repository": "synthetic",
+            "revision": "0000000000000000000000000000000000000000",
+            "path": "fixture.json",
+            "git_blob_sha": "0000000000000000000000000000000000000000"
+          }
+        ],
+        "node_ownership": [
+          {
+            "concept_id": "synthetic.math.first",
+            "owning_repository": "synthetic",
+            "owning_source_ref": "src:synthetic:0000000000000000000000000000000000000000:fixture.json"
+          },
+          {
+            "concept_id": "synthetic.math.second",
+            "owning_repository": "synthetic",
+            "owning_source_ref": "src:synthetic:0000000000000000000000000000000000000000:fixture.json"
+          }
+        ]
+      },
+      "truncated": false,
+      "diagnostics": {
+        "truncation_reason": "NONE",
+        "max_depth_applied": 8,
+        "max_results_applied": 96,
+        "nodes_visited": 2,
+        "total_unbounded_matches": 2,
+        "errors": []
+      }
+    },
+    "render_status": "RENDER_OK",
+    "renderer_version": "proposal-fixture-not-rendered",
+    "layout_or_sample_identity": "edaff7b2f7fcae00098b080717155531622054bf07e8a3201422c9bef33ff78f",
+    "accessible_alternative": {
+      "format": "ordered_list",
+      "title": "Synthetic prerequisite sequence",
+      "description": "First precedes second; design fixture only",
+      "concept_ids": [
+        "synthetic.math.first",
+        "synthetic.math.second"
+      ],
+      "edge_rows": [
+        {
+          "prerequisite_id": "synthetic.math.first",
+          "dependent_id": "synthetic.math.second"
+        }
+      ],
+      "point_rows": []
+    },
+    "provenance": {
+      "validation_level": "L0",
+      "license": "NOASSERTION",
+      "independent_scientific_review": "PENDING",
+      "rights_review": "DEFERRED",
+      "independent_security_review": "PENDING"
+    },
+    "diagnostics": []
+  },
+  "plot_expected_points": [
+    {
+      "x": -1,
+      "y": -1
+    },
+    {
+      "x": 0,
+      "y": 1
+    },
+    {
+      "x": 1,
+      "y": 3
+    }
+  ]
+}

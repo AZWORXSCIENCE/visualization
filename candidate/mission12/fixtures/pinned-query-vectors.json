@@ -1,0 +1,1520 @@
+[
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "0a4f36e037204859866e83578edae223b02304240d6818663a904e9e94087134",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "5e03595f95a1f6166f8be5271e503426b36bea872cbad723e57f4ba1abc37e61",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "e0846f7b211269b4b1bc62b2f0ae8aee5be3095bddccd3ccdaf790eccb406f03",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "4782edc258d34dcda23d2977c6087e619b6bb30cc36f0c9a4d7237ca07ee435c",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "cd3ce9c136ebd28eb37a9b0c18bdc74473fb7d8865acc64aaa1f49f87a477913",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "f25ab7db2f74577ec75d29400971713cec6f46d7b40e368a2464d34ca54c4b06",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "d719dee7071b8b368746443f75837d92ba02bc2c84a72c1e9aa22492d7f44f93",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "a1d011138fdbd1e8779f02942084dd572d130e05f11078c1629f6352f3c18fa8",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "f28a9723b56db31e7232b1cb5cdedd553a9eb35b5e1b78d0bfa1eeba160563fa",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "fe316fa30bd27acaaeb556e7b6a5485a25188d85bf6c38ced5cc2ab1d03b806a",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "c1fa1ede45ee4cf01d3e9cf4b6aa3b11f00cd5647ff75b67e4c97e2df03414a8",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "get_node",
+      "concept_id": "synthetic.fake.absent",
+      "max_depth": 0,
+      "max_results": 1
+    },
+    "result_sha256": "fe0aa31034581ab991c835c62a2b317ac5f15307a83a76c838bc769e39b865ae",
+    "status": "UNKNOWN_CONCEPT"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "e1b71bc23684fb16b9db0044033f0830844100e87db4ac15317d03b4eb9de497",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "5ead46101b22bf14d075f60ac30784095781e8de2f337e0423771bd42fa89e27",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "32db4036bd03e626924fff2e014c48bb56ff549462109adb3660a67ed4f4aa28",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "3c6fb713f2b8ee021ddce0b42b3cfb6513f437fd7697a8bdd8a98589ca8ff177",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "6bd1d292de8245f55300da38f272268bc1b0a22e49b4c2a66034deafa02a1ea6",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "2875bc3204f67758e91d97d3550f1b870ac54bb27b5a313f6a48243ee738757d",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "648546683b9d1b661a57f984e60b2bc334451566ea41768bea43a6c879cb26ba",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "47f4e1d45eb925d4e32e2b832eebd587a5cabd2b03ac3a780ebfea163756409a",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "d9346ba51370515d7205f810bf6569030ce8507cc58745712ba0d4062c498de1",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "3699000a50558ee9c7b9a7cf9896fdb91da1c0a30d6491804634c584ed8e1002",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "35cf5a99514ac667cd3682acc4defa735bc25b47c715de4d13336e7d686705d5",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "d7f1eae22fc68ae9351bffc3b7fccb4d8a2481d2430092da9c15a8f874b2f537",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "88440efc0e425e14c749f75bbead217bdf78229dc180618a699c84b256f7acae",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "a42348b39f1a2b02e9b1bc2151b141979468e700987ae171de04b3bf0ff0e26a",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "0fefc32b6911e4050748244e8f76f5c1c05eec474a6e15685bf9051f586c4d10",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "131f4a922f0ca04efea74500e0c75d4abad20f6484286633572ca3cd782039d7",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "0aa85bfa9a3f216d4c7c1635230f24a4cd99f2cdec487b739f3013fed0ffea45",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "cb7b4c84796f10400be3fa1751aa1a57e2479063679faeed836ea88518585db1",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "ea8fabfa9df1fa07eaa56e039ca2aab75251f42b9165ca98f5804f6fbb706f65",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "8e8698fc780f425f71cac7e1c2420abbb16a1107325bcd5771a56c44444f6be7",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "2a051266a438fc92ed5d867d26b891c99f24fd938147560546d742dfe26b2fa0",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "55ce4fb75a5b146388b2780306d57035ce49380c1c8375b26e1132b24b5bae36",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "94bb2c039bcd318f3c2874f986f3b9fc2e9d442a49a8ab02f47f95c0db77e1d9",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "a07e3a04c38b95651b8721c686e750a7de29f07a0522b7baa662f6c24974b446",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "fb0cc4cc261129aa302ab7c95dc7604ce1ac62cc99d60041374b3a609bc6a3ff",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "df62a355ba72f45fd5abac0b7344b360ea118bb39cde99866f152bebb545bede",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "b5e27110659a1d24836051ca02277e973a2d42a95e7221ed42597476523569e7",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "e3d0f92faacb96a804d455f9a4a118bd886857731d160df15e836bc054100001",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "10eef8054f27616fd51c51b4be5b84134ebdc4c567217b79a0a002d2bbecbb81",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "b16743dc3943692fb7abf4a9b91f0d22f7353c93b29f2b4d3d0a43a39b58fd75",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "5d3adc1b10b4a40fe776455c88f9d8d8f2c4c9fffa546e12d2f165a4e5b09f8c",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "49333910cb164028561c536a4f66ac792ae413a275216ed214391ae633ff6288",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "prerequisites",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "93b23c56f415e105d10f6efa15437923c1ab3ae0b301c18ecca1a39f8832666a",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "4b8cbd6910e130a22efda5a8301f20506e3c67dfdb04246fdb8c460d91602ccf",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "1a7b51f12af9eed9a9bf15a86472092234abdb7c52d49162fd61a6ef0911ad8c",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "172e25a43c1d56d5f0989f844f7c8310bf4f2876b155ff1f02e25b26298dad9b",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "ba3319011698210742606c10b6071a7c0e608098655632e0071673c8a434b6ce",
+    "status": "OK_EMPTY"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "608e1f4a7155f06a818a2d6bde3c988d74c7d58b43950ca5fe6c6d4ca03a7362",
+    "status": "OK_EMPTY"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "b3e12ea42dc6ff57e7bc47c00abe86325f4966023a11709b11d50f7835a5989a",
+    "status": "OK_EMPTY"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "52d9765bc788425653497e0169610196f3b1d3f8b843097ec7d45e9ae0c679e1",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "c0f1320781dcc4472b73d77b6d4d59566c16bf68ecf75c6b133ea445d4359857",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "6311449cf54704931a0edd47764b8afdc7ed6497e046ef456bb16a55ec87b6ee",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "a171c8c27d7503f7bf81c71fe761b2ebc694136e460a837027d0599d187f6080",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "bcddac352997536c29d50c2a5ea5f0c41640f95f911c67e4601b0a967dc96e60",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "65512d57009d1bed82326e0c06da60dfc8a2787547cc587988e45772fa4d33c7",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "9873c94b37fb0e16e6315a7e02e3540fd81a4ed5a425f6737183de968de3dccd",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "3e579d89f271f4687234254712a29d3eccdabb468ee69f3bebb6ec2cd8ae18fc",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "d5f41df9b23dad3d0a72b81c541cf25578a783aaf4dc05cde9e2022e7632f102",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "3ea5de7ae1d883d86a908ff6d2332c1288b6317d01f6d20ccc7729b8a822ebf4",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "a6752f59db921cbba2db0962085d3ba7638d7c2df531ec293e8b7a3710ad995b",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "dc06379e12f16228152a599e3292f0c6a681731c753cdc36e045a2f0871404fb",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "fd6bc9f785d2febae035031b3179784dde0dcd82e6c37658aa137e6c0d4973fc",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "235b95a3812bf44de78b968de7229e1f28328e0f1915f7caf1b6a0e962fb0c4e",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "6656aee8de860d1e00c163944ad58883debd89a2f850b7667c1f7fe135b4c681",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "348dd0f3cf8424e6bfa618970c1400b712584794f0daa8a2ee707bb824df3da0",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "03be12302821a447e1ceb31260cd22ebaaca71a078bb4ae320604b1e73aa75d9",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "c6b01c4c4ef6ff37b6a40cca30dc7ba6b685fceae4d4a0589329d8109c6da57d",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "01182e5d382f3df01ddc67d41e31dd2a3059ffe8c31842ad7c839f51d6b66a8d",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "7b3d032fe25288ad8037c3f5e46029699ff696346f1eba19b1ebea49621f2558",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "9ce06db3b095955722adb197703e10ec13b85d270060aa7f49fb29aa2de818f9",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "89df7922cf570c3cefdda4e7279a76b3bcae0d13c860fea18f6471f9035509ff",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "450c3db2a66525bbe1574e0680b9930887a57b4c2bab67021d4b6cf65680a91c",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "d47c1e8423e333fbbc46046458fa7f2b20d0f75735f96beebda3fba96c0cb374",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 1,
+      "max_results": 1
+    },
+    "result_sha256": "24df4ede2190fa7ad074895dce39aabdd83a281a0b8271323830316a7ec755ff",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 3,
+      "max_results": 8
+    },
+    "result_sha256": "60b8c65c73e4833a81830977f32543406c13d3ab807b94eca624e1f5e0fe73cf",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "dependents",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 64,
+      "max_results": 1000
+    },
+    "result_sha256": "8228251fcad1be47a969ec2f23745cc6a384dac034e1ff3dd5e7dcf58552b851",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "4d1c8ef9950ed91b9082d4ef586369ec9703bc492683ec9d95c6cce95270c9df",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "9d6e7aa440309e34dc1b4c7c49fa698bdca8fb94fd2a258ea4ab0b64a0a8f1ce",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "aerospace.fundamentals.aerodynamics",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "28b5c5529766735d1f18f1b86dc3d980da2cc6a20d2aa7dc322477bff82d50e2",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "6f0b9e74cc9fd50e5f909231116b5d0d896501e7bbb787bdc8e3d97796f9ad90",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "c79516e52ef8b9f220d648c5d22a3bfbf4dd2efeaee6e0bc66a43d0f61a26c24",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "artificial-intelligence.fundamentals.neural-networks",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "070505f60d3a13abd288e0a44f322fee70aa94a1039059d016fda4e189a47300",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "ed8cafbd1ad51e162caf77619d24aa1f0c0f729fc8807a2f9fd8fc782e27de53",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "b76f5f9e77ad6e7b8e3ea4fbbb3a5f140a41f0ebc811866cbfd5482de7d35388",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "biology.cell.cell-structure",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "114bd56a3fc4c0a28048356681a5128da2a30981a6fccbc580da7755ed652636",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "6ffd3d78090b08313c0642d4e829991005ad48c8ccd013472a2c6ddd1d4b908e",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "c8e46ab409437c2d1f4d0bbcd338dcb7f0ce6e07210e40901deec812d4dd36eb",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "chemistry.fundamentals.periodic-trends",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "251e3862d3b64b0f3ded584d2c40f6e2320cdbda7ee8456a9fd970405518caa5",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "be6be9227462fab35238752f4849902347b6ab65332a388fc6f6907274c569da",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "663900e966bfa12adb056c4c1fe6dae7d4af650465045f7f90765b2d235a826c",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "earth-science.atmosphere.weather-climate",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "dfe6fafcfbe70b232907d8b8ec28c3161b22abca29005b4ac2de93805a775815",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "cd4aaa6273dad3bf92fb2265f81692236f36e854dcc2412600cf2f7c2a213ce5",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "b7f2cccd697afe3d54e4040ddd576ece748d4ab8cd81d5c4b01810bbc395a30e",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "energy.fundamentals.solar-energy",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "2249faef8d7c8398d5c53258be9a08d921aa1c7e27e8661305f5903c9c964ea8",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "7793a58fa8a95a5d6e64e3ef0594b348fbab4a9ccbbeff0fe3907e8f383c3a06",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "2cd4c7c5aefc063bee85f585375f9975fba47f08f17a2676e92dad40b98b9fca",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "materials-science.fundamentals.crystal-structures",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "fcaed89e585caaadbb14c06e687283a752f4e0dfb8eb331cc14ae9e79722e8a7",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "e1b99f784ffa435bd123eff7c1feaa15facb898274bed2bd3c8aabe2ac18a6fe",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "d200797d1094052bf87a58d6b91c2a4f8b79823f215dd844f2f202504f49d00b",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "math.geometry.vectors-2d",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "b87eb79c0c87afd838df7013d3fcafcdca7209b7422339d5366ac41fa293030b",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "be0f45e45988eaa98d53f7c1d22aca63a29753036273f656847e678fab0130d6",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "4a6e285cbf1db08d67e2d3f384206d48e164645ed4f971a21dee6d9cc51003f5",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "physics.measurement.si-units",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "d1c6db1956f451a7d44b1430d1f9bf35ff20e4827157574e1aaeb2b979347404",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "40a7689fcd59017770476a35fb594a03779d5b0e3082859946e0bf73e39d7739",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "9344fc8302e53e443534ec20b035f1c118fc39e99be1e462c12c63e159222465",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "quantum.fundamentals.quantum-states",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "771a5bd164f146dbcbec737699ebedae99869a53a06ba27e427c74230170e8ac",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "eeff5e367ff4746e2a8efb01ec9ae4332d9029ba7d306c5d8b693e64ab23b92d",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "40824864859cafb35468cbc0c369fba750152d00dcffbc7b536776404f1d34d2",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": "statistics.descriptive.summary",
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "6b263667afd34f81ad1d5e623a678d82fcf83fe63095fddb57233b80b02b325b",
+    "status": "OK"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": null,
+      "max_depth": 1,
+      "max_results": 1,
+      "include_target": true
+    },
+    "result_sha256": "b2d1bd283838e5b7fe938287dbf8a3673396dbcdbbdce9275a90846fc682bd21",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": null,
+      "max_depth": 3,
+      "max_results": 8,
+      "include_target": true
+    },
+    "result_sha256": "f3bf2c2d21adbb728d522efa453acded8f80e4252f241bf710a3da4b32b36ecb",
+    "status": "OK_TRUNCATED"
+  },
+  {
+    "query": {
+      "contract_id": "knowledge-graph.query-spec.v0.1",
+      "schema_version": "0.1.0",
+      "snapshot_sha256": "fd07a73557c00a6adc3dcb5a82a938a129caa99e6f51d9981f9509a6148c6abe",
+      "operation": "learning_order",
+      "concept_id": null,
+      "max_depth": 64,
+      "max_results": 1000,
+      "include_target": true
+    },
+    "result_sha256": "0e9f16fb5d02fd3a1ab9ed7996237e49292f14efe9364a5a931336d6314ea82f",
+    "status": "OK"
+  }
+]
