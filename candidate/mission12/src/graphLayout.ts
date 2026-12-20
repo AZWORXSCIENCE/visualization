@@ -26,23 +26,33 @@ function compareCodePoint(a: string, b: string): number {
 
 function makeRejectedGraph(
   rawInput: unknown,
-  diagnostics: RenderDiagnostic[]
+  diagnostics: RenderDiagnostic[],
+  proof?: GraphQuerySpec
 ): GraphRenderOutput {
   diagnostics=diagnostics.slice(0,32).map(d=>({code:d.code.slice(0,64),message:d.message.slice(0,500)}));
-  let inputDigest = '0'.repeat(64);
+  let inputDigest: string;
+  let safe: Record<string,unknown> | null = null;
   try {
+    const json = canonicalJson(rawInput);
     inputDigest = digestCanonicalObject(rawInput);
+    const parsed = JSON.parse(json);
+    if (parsed && typeof parsed === 'object' && !Array.isArray(parsed)) safe = parsed;
   } catch {
     inputDigest = digestCanonicalObject({ error: 'UNSERIALIZABLE_INPUT' });
   }
-  // Never echo malformed or unverified producer bytes in a rejected render.
-  const producerResult = null;
-  const dataClass =
-    typeof rawInput === 'object' &&
-    rawInput !== null &&
-    (rawInput as Record<string, unknown>).data_class === 'PINNED_PRODUCER'
-      ? 'PINNED_PRODUCER'
-      : 'SYNTHETIC_EDUCATIONAL';
+  // Retain only independently verified producer bytes when the renderer alone
+  // rejected the graph. Never access untrusted getters or echo forged metadata.
+  const dataClass = safe?.data_class === 'PINNED_PRODUCER' ? 'PINNED_PRODUCER' : 'SYNTHETIC_EDUCATIONAL';
+  let producerResult: GraphViewSpec['producer_result'] | null = null;
+  if (safe?.data_class === 'PINNED_PRODUCER' || safe?.data_class === 'SYNTHETIC_EDUCATIONAL') {
+    const neutral = {
+      contract_id:'visualization.graph-view.v0.1', schema_version:'0.1.0',
+      data_class:dataClass, producer_result:safe.producer_result,
+      layout_policy:'layered_dag', edge_direction:'prerequisite_to_dependent',
+      bounds:{max_visible_nodes:1,max_visible_edges:0}, visible_concept_ids:[],visible_edges:[]
+    };
+    if (validateGraphViewSpec(neutral,proof).ok) producerResult = neutral.producer_result as GraphViewSpec['producer_result'];
+  }
 
   const result: RenderResult = {
     contract_id: 'visualization.render-result.v0.1',
@@ -83,7 +93,7 @@ function makeRejectedGraph(
 export function renderGraphView(spec: unknown, proof?: GraphQuerySpec): GraphRenderOutput {
   const validation = validateGraphViewSpec(spec,proof);
   if (!validation.ok) {
-    return makeRejectedGraph(spec, validation.diagnostics);
+    return makeRejectedGraph(spec, validation.diagnostics, proof);
   }
 
   const validSpec = spec as GraphViewSpec;

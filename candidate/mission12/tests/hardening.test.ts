@@ -34,6 +34,18 @@ describe('Independent Mission 12 regressions',()=>{
    rendered.result.producer_result!.status='OK_EMPTY';expect(spec.producer_result.status).toBe('OK');expect(validateRenderResult(rendered.result,spec,q).ok).toBe(false);
    const fake=structuredClone(spec);fake.producer_result.query_digest='f'.repeat(64);expect(validateGraphViewSpec(fake,q).ok).toBe(false);
  });
+ it('preserves verified producer on renderer rejection and never accesses malicious getters',()=>{
+  const q={...FULL_PINNED_QUERY},p=replayPinnedQuery(q);
+  const bad={...g,data_class:'PINNED_PRODUCER',producer_result:p,bounds:{max_visible_nodes:0,max_visible_edges:0},visible_concept_ids:[],visible_edges:[]};
+  const rejected=renderGraphView(bad,q);
+  expect(rejected.result.render_status).toBe('RENDER_REJECTED');
+  expect(rejected.result.producer_result).toEqual(p);
+  expect(rejected.nodes).toEqual([]);
+  const forged=structuredClone(bad);forged.producer_result.query_digest='f'.repeat(64);
+  expect(renderGraphView(forged,q).result.producer_result).toBeNull();
+  const getter={get data_class(){throw Error('must not invoke getter')}};
+  expect(renderGraphView(getter).result.render_status).toBe('RENDER_REJECTED');
+ });
  it('checks bounded max plot samples, cosine numeric values and output schema error on out-of-bounds evaluated points',()=>{
    const base={contract_id:'visualization.plot-spec.v0.1',schema_version:'0.1.0',epistemic_label:'SYNTHETIC_EDUCATIONAL',plot_mode:'allowlisted_function',chart_type:'line',function_id:'cos',domain:{x_min:0,x_max:Math.PI},parameters:{amplitude:2,frequency:1,phase:0,offset:1},sampling_count:1000,x_axis:{label:'x',unit:'rad'},y_axis:{label:'y',unit:'1'},series_label:'cos'};
    const x=renderPlotSpec(base);expect(x.points).toHaveLength(1000);expect(x.points[0]!.y).toBe(3);expect(x.points[999]!.y).toBe(-1);
