@@ -1,0 +1,28 @@
+// Generate static validators from precisely pinned local schemas. No network/schema downloads.
+import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
+import Ajv2020 from 'ajv/dist/2020.js';
+import standalone from 'ajv/dist/standalone/index.js';
+import { buildSync } from 'esbuild';
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'..');
+const read=(name)=>readFileSync(resolve(root,name));
+const hash=(b,algo='sha256')=>createHash(algo).update(b).digest('hex');
+const blob=(b)=>hash(Buffer.concat([Buffer.from(`blob ${b.length}\0`),b]),'sha1');
+const proposal=read('proposals/mission-12-handoff/CONTRACT_PROPOSAL.json');
+if(hash(proposal)!=='236f05221bb3128f785f775ad209d43485725948f69949eaad9cf0444c7b76be') throw Error('CONTRACT_INTEGRITY');
+const producer=read('fixtures/knowledge-graph.query-result.v0.1.schema.json');
+const query=read('fixtures/knowledge-graph.query-spec.v0.1.schema.json');
+if(blob(producer)!=='28bab74784e90dc79cca12ea8b05046ab1e4422f'||blob(query)!=='f24c52e3a31606ea89d25e8733423740a97c0512') throw Error('PRODUCER_SCHEMA_INTEGRITY');
+const snap=read('fixtures/pinned-snapshot.json');
+if(hash(snap)!=='4d44c897b7fa207f9b8e656078634713aa57f2cde872ef89b89c0c29aa1ed6a2') throw Error('SNAPSHOT_FIXTURE_INTEGRITY');
+const p=JSON.parse(proposal), r=JSON.parse(producer), q=JSON.parse(query);
+const ajv=new Ajv2020({strict:true,strictTypes:false,strictRequired:false,code:{source:true,esm:true},allErrors:false,ownProperties:true});
+for(const schema of [r,q,...p.contracts.map(c=>c.json_schema)]) ajv.addSchema(schema);
+const exports={graphSchema:p.contracts[0].json_schema.$id,plotSchema:p.contracts[1].json_schema.$id,renderSchema:p.contracts[2].json_schema.$id,producerSchema:r.$id,querySchema:q.$id};
+const code=standalone(ajv,exports);
+const bundle=buildSync({stdin:{contents:code,resolveDir:root,sourcefile:'standalone-validator.js'},bundle:true,format:'esm',platform:'browser',target:'es2022',write:false,legalComments:'inline',minify:true});
+const out=resolve(root,'src/generated');mkdirSync(out,{recursive:true});
+writeFileSync(resolve(out,'schema.ts'),'// @ts-nocheck\n// Generated offline from exact local schemas; DO NOT EDIT.\n'+bundle.outputFiles[0].text);
+writeFileSync(resolve(out,'pins.ts'),'// Generated pinned bytes, DO NOT EDIT.\nexport const proposalRaw = '+JSON.stringify(proposal.toString('utf8'))+';\nexport const snapshotRaw = '+JSON.stringify(snap.toString('utf8'))+';\n');

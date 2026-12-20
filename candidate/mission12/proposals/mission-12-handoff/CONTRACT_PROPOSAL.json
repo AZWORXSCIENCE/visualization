@@ -1,0 +1,744 @@
+{
+  "status": "PROPOSED_NOT_IMPLEMENTED",
+  "governance": {
+    "validation_level": "L0",
+    "license": "NOASSERTION",
+    "independent_scientific_review": "PENDING",
+    "rights_review": "DEFERRED",
+    "independent_security_review": "PENDING"
+  },
+  "producer_schema": {
+    "repo": "knowledge-graph",
+    "ref": "22f3962e16039a17c5322560944c7ac31519da9d",
+    "path": "candidate/mission10/contracts/knowledge-graph.query-result.v0.1.schema.json",
+    "sha": "28bab74784e90dc79cca12ea8b05046ab1e4422f"
+  },
+  "producer_schema_id": "https://azworxscience.invalid/proposals/knowledge-graph.query-result.v0.1.schema.json",
+  "schema_resolution": "Load exact pinned producer schema into an offline registry; never fetch schema URLs at runtime. Verify immutable source bytes and digest; schema validity is not source authenticity.",
+  "byte_limit": 1000000,
+  "contracts": [
+    {
+      "contract_id": "visualization.graph-view.v0.1",
+      "json_schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://azworxscience.invalid/proposals/visualization.graph-view.v0.1.schema.json",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "contract_id": {
+            "const": "visualization.graph-view.v0.1"
+          },
+          "schema_version": {
+            "const": "0.1.0"
+          },
+          "data_class": {
+            "enum": [
+              "PINNED_PRODUCER",
+              "SYNTHETIC_EDUCATIONAL"
+            ]
+          },
+          "producer_result": {
+            "$ref": "https://azworxscience.invalid/proposals/knowledge-graph.query-result.v0.1.schema.json"
+          },
+          "layout_policy": {
+            "enum": [
+              "layered_dag",
+              "discipline_clustered",
+              "learning_path_sequence"
+            ]
+          },
+          "edge_direction": {
+            "const": "prerequisite_to_dependent"
+          },
+          "bounds": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "max_visible_nodes": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 250
+              },
+              "max_visible_edges": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 600
+              }
+            },
+            "required": [
+              "max_visible_nodes",
+              "max_visible_edges"
+            ]
+          },
+          "visible_concept_ids": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,}$",
+              "maxLength": 256
+            },
+            "maxItems": 250,
+            "minItems": 0,
+            "uniqueItems": true
+          },
+          "visible_edges": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "prerequisite_id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,}$",
+                  "maxLength": 256
+                },
+                "dependent_id": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,}$",
+                  "maxLength": 256
+                }
+              },
+              "required": [
+                "prerequisite_id",
+                "dependent_id"
+              ]
+            },
+            "maxItems": 600,
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "contract_id",
+          "schema_version",
+          "data_class",
+          "producer_result",
+          "layout_policy",
+          "edge_direction",
+          "bounds",
+          "visible_concept_ids",
+          "visible_edges"
+        ]
+      }
+    },
+    {
+      "contract_id": "visualization.plot-spec.v0.1",
+      "json_schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://azworxscience.invalid/proposals/visualization.plot-spec.v0.1.schema.json",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "contract_id": {
+            "const": "visualization.plot-spec.v0.1"
+          },
+          "schema_version": {
+            "const": "0.1.0"
+          },
+          "epistemic_label": {
+            "const": "SYNTHETIC_EDUCATIONAL"
+          },
+          "plot_mode": {
+            "enum": [
+              "allowlisted_function",
+              "declarative_samples"
+            ]
+          },
+          "chart_type": {
+            "enum": [
+              "line",
+              "scatter",
+              "bar",
+              "histogram",
+              "vector_2d",
+              "discrete_sequence",
+              "synthetic_distribution"
+            ]
+          },
+          "function_id": {
+            "enum": [
+              "linear",
+              "quadratic",
+              "sin",
+              "cos"
+            ]
+          },
+          "domain": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "x_min": {
+                "type": "number",
+                "minimum": -100,
+                "maximum": 100
+              },
+              "x_max": {
+                "type": "number",
+                "minimum": -100,
+                "maximum": 100
+              }
+            },
+            "required": [
+              "x_min",
+              "x_max"
+            ]
+          },
+          "parameters": {
+            "type": "object"
+          },
+          "sampling_count": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 1000
+          },
+          "declarative_points": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "x": {
+                  "type": "number",
+                  "minimum": -1000000,
+                  "maximum": 1000000
+                },
+                "y": {
+                  "anyOf": [
+                    {
+                      "type": "number",
+                      "minimum": -1000000,
+                      "maximum": 1000000
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                }
+              },
+              "required": [
+                "x",
+                "y"
+              ]
+            },
+            "maxItems": 5000,
+            "minItems": 1,
+            "uniqueItems": true
+          },
+          "x_axis": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "unit": {
+                "type": "string",
+                "maxLength": 32
+              }
+            },
+            "required": [
+              "label",
+              "unit"
+            ]
+          },
+          "y_axis": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "unit": {
+                "type": "string",
+                "maxLength": 32
+              }
+            },
+            "required": [
+              "label",
+              "unit"
+            ]
+          },
+          "series_label": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        },
+        "required": [
+          "contract_id",
+          "schema_version",
+          "epistemic_label",
+          "plot_mode",
+          "chart_type",
+          "x_axis",
+          "y_axis",
+          "series_label"
+        ],
+        "oneOf": [
+          {
+            "properties": {
+              "plot_mode": {
+                "const": "allowlisted_function"
+              },
+              "chart_type": {
+                "enum": [
+                  "line",
+                  "scatter"
+                ]
+              }
+            },
+            "required": [
+              "function_id",
+              "domain",
+              "parameters",
+              "sampling_count"
+            ],
+            "not": {
+              "required": [
+                "declarative_points"
+              ]
+            }
+          },
+          {
+            "properties": {
+              "plot_mode": {
+                "const": "declarative_samples"
+              }
+            },
+            "required": [
+              "declarative_points"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "function_id"
+                  ]
+                },
+                {
+                  "required": [
+                    "domain"
+                  ]
+                },
+                {
+                  "required": [
+                    "parameters"
+                  ]
+                },
+                {
+                  "required": [
+                    "sampling_count"
+                  ]
+                }
+              ]
+            }
+          }
+        ],
+        "allOf": [
+          {
+            "if": {
+              "required": [
+                "function_id"
+              ],
+              "properties": {
+                "function_id": {
+                  "const": "linear"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "parameters": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "a": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "b": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "a",
+                    "b"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "function_id"
+              ],
+              "properties": {
+                "function_id": {
+                  "const": "quadratic"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "parameters": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "a": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "b": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "c": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "a",
+                    "b",
+                    "c"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "function_id"
+              ],
+              "properties": {
+                "function_id": {
+                  "const": "sin"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "parameters": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "amplitude": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "frequency": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "phase": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "offset": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "amplitude",
+                    "frequency",
+                    "phase",
+                    "offset"
+                  ]
+                }
+              }
+            }
+          },
+          {
+            "if": {
+              "required": [
+                "function_id"
+              ],
+              "properties": {
+                "function_id": {
+                  "const": "cos"
+                }
+              }
+            },
+            "then": {
+              "properties": {
+                "parameters": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "amplitude": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "frequency": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "phase": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    },
+                    "offset": {
+                      "type": "number",
+                      "minimum": -100,
+                      "maximum": 100
+                    }
+                  },
+                  "required": [
+                    "amplitude",
+                    "frequency",
+                    "phase",
+                    "offset"
+                  ]
+                }
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "contract_id": "visualization.render-result.v0.1",
+      "json_schema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "$id": "https://azworxscience.invalid/proposals/visualization.render-result.v0.1.schema.json",
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "contract_id": {
+            "const": "visualization.render-result.v0.1"
+          },
+          "schema_version": {
+            "const": "0.1.0"
+          },
+          "data_class": {
+            "enum": [
+              "PINNED_PRODUCER",
+              "SYNTHETIC_EDUCATIONAL"
+            ]
+          },
+          "input_digest": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "producer_result": {
+            "anyOf": [
+              {
+                "$ref": "https://azworxscience.invalid/proposals/knowledge-graph.query-result.v0.1.schema.json"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "render_status": {
+            "enum": [
+              "RENDER_OK",
+              "RENDER_TRUNCATED",
+              "RENDER_REJECTED",
+              "RENDER_ERROR"
+            ]
+          },
+          "renderer_version": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 64
+          },
+          "layout_or_sample_identity": {
+            "type": "string",
+            "pattern": "^[0-9a-f]{64}$"
+          },
+          "accessible_alternative": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "format": {
+                "enum": [
+                  "graph_table",
+                  "plot_table",
+                  "ordered_list",
+                  "diagnostic"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 120
+              },
+              "description": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 500
+              },
+              "concept_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,}$",
+                  "maxLength": 256
+                },
+                "maxItems": 250,
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "edge_rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "prerequisite_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,}$",
+                      "maxLength": 256
+                    },
+                    "dependent_id": {
+                      "type": "string",
+                      "pattern": "^[a-z][a-z0-9-]*(\\.[a-z][a-z0-9-]*){2,}$",
+                      "maxLength": 256
+                    }
+                  },
+                  "required": [
+                    "prerequisite_id",
+                    "dependent_id"
+                  ]
+                },
+                "maxItems": 600,
+                "minItems": 0,
+                "uniqueItems": true
+              },
+              "point_rows": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "properties": {
+                    "x": {
+                      "type": "number",
+                      "minimum": -1000000,
+                      "maximum": 1000000
+                    },
+                    "y": {
+                      "anyOf": [
+                        {
+                          "type": "number",
+                          "minimum": -1000000,
+                          "maximum": 1000000
+                        },
+                        {
+                          "type": "null"
+                        }
+                      ]
+                    }
+                  },
+                  "required": [
+                    "x",
+                    "y"
+                  ]
+                },
+                "maxItems": 5000,
+                "minItems": 0,
+                "uniqueItems": true
+              }
+            },
+            "required": [
+              "format",
+              "title",
+              "description",
+              "concept_ids",
+              "edge_rows",
+              "point_rows"
+            ]
+          },
+          "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "validation_level": {
+                "const": "L0"
+              },
+              "license": {
+                "const": "NOASSERTION"
+              },
+              "independent_scientific_review": {
+                "const": "PENDING"
+              },
+              "rights_review": {
+                "const": "DEFERRED"
+              },
+              "independent_security_review": {
+                "const": "PENDING"
+              }
+            },
+            "required": [
+              "validation_level",
+              "license",
+              "independent_scientific_review",
+              "rights_review",
+              "independent_security_review"
+            ]
+          },
+          "diagnostics": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "code": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 64
+                },
+                "message": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 500
+                }
+              },
+              "required": [
+                "code",
+                "message"
+              ]
+            },
+            "maxItems": 32,
+            "minItems": 0,
+            "uniqueItems": true
+          }
+        },
+        "required": [
+          "contract_id",
+          "schema_version",
+          "data_class",
+          "input_digest",
+          "producer_result",
+          "render_status",
+          "renderer_version",
+          "layout_or_sample_identity",
+          "accessible_alternative",
+          "provenance",
+          "diagnostics"
+        ]
+      }
+    }
+  ],
+  "semantic_validation_required": true
+}
